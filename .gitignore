@@ -3,4 +3,5 @@
 *.tfstate.*
 *.tfvars
 *.pem
-crash.logscreenshots/01-aws-cli-identity.png
+crash.log
+screenshots/01-aws-cli-identity.png
