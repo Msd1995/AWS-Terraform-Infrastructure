@@ -1,0 +1,6 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.pem
+crash.logscreenshots/01-aws-cli-identity.png
